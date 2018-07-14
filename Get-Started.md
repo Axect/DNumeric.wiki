@@ -1,5 +1,3 @@
-# Get Started
-
 ## Import to your project
 
 * Just edit your dub.json or dub.sdl as follows - [DNumeric](https://code.dlang.org/packages/dnumeric)
